@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoológico EcoReserva BioSantuario | Conservación y Naturaleza</title>
+    <meta name="description" content="Bienvenido a EcoReserva BioSantuario. Explora la vida silvestre, programas educativos, recorridos guiados y conservación animal.">
+    <meta name="keywords" content="zoológico, animales, conservación, mamíferos, aves, reptiles, animales acuáticos, turismo ecológico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Estilos principales -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="navbar" id="top">
+        <div class="container navbar-container">
+            <a href="#inicio" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-title">EcoReserva</span>
+                    <span class="brand-subtitle">BioSantuario Natural</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="#animales" class="nav-link"><i class="fa-solid fa-paw"></i> Animales</a>
+                <a href="#servicios" class="nav-link"><i class="fa-solid fa-concierge-bell"></i> Servicios</a>
+                <a href="#educacion" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Educación</a>
+                <a href="#contacto" class="nav-link"><i class="fa-solid fa-envelope"></i> Contacto</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contacto" class="btn btn-primary btn-sm"><i class="fa-solid fa-ticket"></i> Planear Visita</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- PARTE 1: Página Principal / Banner Hero -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge badge-success mb-3"><i class="fa-solid fa-shield-heart"></i> Santuario de Conservación Silvestre</span>
+                <h1 class="hero-title">Descubre la Magia de la <span class="text-gradient">Vida Silvestre</span></h1>
+                <p class="hero-description">
+                    Un espacio dedicado al cuidado, protección y concienciación sobre la biodiversidad de nuestro planeta. Conoce más de 200 especies en un hábitat natural sustentable.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#animales" class="btn btn-primary btn-lg"><i class="fa-solid fa-compass"></i> Explorar Animales</a>
+                    <a href="#servicios" class="btn btn-outline btn-lg"><i class="fa-solid fa-calendar-check"></i> Ver Servicios y Precios</a>
+                </div>
+            </div>
+            
+            <div class="hero-card-banner">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1534567153574-2b12153a87f0?auto=format&fit=crop&w=800&q=80" alt="Zoológico BioSantuario Banner" class="hero-img">
+                    <div class="hero-floating-badge">
+                        <i class="fa-solid fa-award"></i>
+                        <div>
+                            <strong>+150 Hectáreas</strong>
+                            <span>de Reserva Natural protegida</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información Destacada / Stats -->
+    <section class="highlights-section">
+        <div class="container">
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon icon-green"><i class="fa-solid fa-tree"></i></div>
+                    <div class="highlight-info">
+                        <h3>Hábitats Bioclimáticos</h3>
+                        <p>Diseñados según las condiciones climáticas del lugar de origen de cada especie.</p>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon icon-amber"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <div class="highlight-info">
+                        <h3>Rescate y Rehabilitación</h3>
+                        <p>Programa activo de rescate de animales y reintroducción a la fauna marina y terrestre.</p>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon icon-blue"><i class="fa-solid fa-book-open-reader"></i></div>
+                    <div class="highlight-info">
+                        <h3>Experiencias Educativas</h3>
+                        <p>Guiados especializados para escuelas, familias y grupos ecoturísticos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTE 1: Sección de Animales -->
+    <section id="animales" class="section section-animals">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle"><i class="fa-solid fa-binoculars"></i> Nuestra Fauna</span>
+                <h2 class="section-title">Nuestra Colección de Especies</h2>
+                <p class="section-description">Selecciona una categoría para explorar la biodiversidad de nuestro zoológico.</p>
+            </div>
+
+            <!-- Filtros por Categoría -->
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all"><i class="fa-solid fa-globe"></i> Todos</button>
+                <button class="filter-btn" data-category="mamiferos"><i class="fa-solid fa-hippo"></i> Mamíferos</button>
+                <button class="filter-btn" data-category="aves"><i class="fa-solid fa-crow"></i> Aves</button>
+                <button class="filter-btn" data-category="reptiles"><i class="fa-solid fa-dragon"></i> Reptiles</button>
+                <button class="filter-btn" data-category="acuaticos"><i class="fa-solid fa-fish-fins"></i> Animales Acuáticos</button>
+            </div>
+
+            <!-- Grid de Animales -->
+            <div class="animals-grid" id="animalsGrid">
+
+                <!-- León -->
+                <div class="animal-card" data-category="mamiferos">
+                    <div class="animal-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80" alt="León Africano">
+                        <span class="animal-tag tag-mamifero">Mamíferos</span>
+                    </div>
+                    <div class="animal-content">
+                        <h3 class="animal-name"><i class="fa-solid fa-crown"></i> León Africano</h3>
+                        <p class="animal-desc">Conocido como el rey de la selva, vive en manadas familiares y destaca por su imponente melena.</p>
+                        <ul class="animal-details">
+                            <li><strong><i class="fa-solid fa-mountain-sun"></i> Hábitat:</strong> Sabanas y pastizales de África subsahariana.</li>
+                            <li><strong><i class="fa-solid fa-star"></i> Características:</strong> Pelaje dorado, rugido audible a 8km.</li>
+                            <li><strong><i class="fa-solid fa-drumstick-bite"></i> Alimentación:</strong> Carnívoro (cebras, antílopes, búfalos).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Elefante -->
+                <div class="animal-card" data-category="mamiferos">
+                    <div class="animal-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=600&q=80" alt="Elefante de Sabana">
+                        <span class="animal-tag tag-mamifero">Mamíferos</span>
+                    </div>
+                    <div class="animal-content">
+                        <h3 class="animal-name"><i class="fa-solid fa-feather-pointed"></i> Elefante de Sabana</h3>
+                        <p class="animal-desc">El mamífero terrestre más grande de la Tierra, reconocido por su gran trompa prensil y memoria prodigiosa.</p>
+                        <ul class="animal-details">
+                            <li><strong><i class="fa-solid fa-mountain-sun"></i> Hábitat:</strong> Bosques y sabanas africanas.</li>
+                            <li><strong><i class="fa-solid fa-star"></i> Características:</strong> Orejas amplias, colmillos de marfil, trompa multifuncional.</li>
+                            <li><strong><i class="fa-solid fa-apple-whole"></i> Alimentación:</strong> Herbívoro (hierbas, corteza, frutas, hojas).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Jirafa -->
+                <div class="animal-card" data-category="mamiferos">
+                    <div class="animal-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=600&q=80" alt="Jirafa">
+                        <span class="animal-tag tag-mamifero">Mamíferos</span>
+                    </div>
+                    <div class="animal-content">
+                        <h3 class="animal-name"><i class="fa-solid fa-ruler-vertical"></i> Jirafa</h3>
+                        <p class="animal-desc">El animal más alto del mundo con un cuello característico que le permite alimentarse de las copas de las acacias.</p>
+                        <ul class="animal-details">
+                            <li><strong><i class="fa-solid fa-mountain-sun"></i> Hábitat:</strong> Sabanas abiertas y zonas arboladas de África.</li>
+                            <li><strong><i class="fa-solid fa-star"></i> Características:</strong> Lengua azul prensil de 45cm, manchas únicas por individuo.</li>
+                            <li><strong><i class="fa-solid fa-seedling"></i> Alimentación:</strong> Herbívoro folívoro (hojas de acacia y brotes).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tigre -->
+                <div class="animal-card" data-category="mamiferos">
+                    <div class="animal-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=600&q=80" alt="Tigre de Bengala">
+                        <span class="animal-tag tag-mamifero">Mamíferos</span>
+                    </div>
+                    <div class="animal-content">
+                        <h3 class="animal-name"><i class="fa-solid fa-paw"></i> Tigre de Bengala</h3>
+                        <p class="animal-desc">Gran felino cazador solitario con un distintivo patrón de rayas negras sobre su pelaje anaranjado.</p>
+                        <ul class="animal-details">
+                            <li><strong><i class="fa-solid fa-mountain-sun"></i> Hábitat:</strong> Bosques tropicales y manglares de la India y Asia.</li>
+                            <li><strong><i class="fa-solid fa-star"></i> Características:</strong> Excelente nadador, visión nocturna 6 veces superior al humano.</li>
+                            <li><strong><i class="fa-solid fa-drumstick-bite"></i> Alimentación:</strong> Carnívoro (ciervos, jabalíes, jabalíes).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Águila -->
+                <div class="animal-card" data-category="aves">
+                    <div class="animal-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1611689342806-0863700ce1e4?auto=format&fit=crop&w=600&q=80" alt="Águila Calva">
+                        <span class="animal-tag tag-ave">Aves</span>
+                    </div>
+                    <div class="animal-content">
+                        <h3 class="animal-name"><i class="fa-solid fa-feather"></i> Águila Calva</h3>
+                        <p class="animal-desc">Aves de presa majestuosa con agudísima vista telescópica capaz de divisar presas a kilómetros de distancia.</p>
+                        <ul class="animal-details">
+                            <li><strong><i class="fa-solid fa-mountain-sun"></i> Hábitat:</strong> Acantilados, montañas y zonas cerca de cuerpos de agua.</li>
+                            <li><strong><i class="fa-solid fa-star"></i> Características:</strong> Envergadura de hasta 2.3 metros, garras afiladas.</li>
+                            <li><strong><i class="fa-solid fa-fish"></i> Alimentación:</strong> Carnívoro / Piscívoro (peces, pequeñas aves, mamíferos).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Delfín -->
+                <div class="animal-card" data-category="acuaticos">
+                    <div class="animal-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1570481662006-a3a1374699e8?auto=format&fit=crop&w=600&q=80" alt="Delfín Mular">
+                        <span class="animal-tag tag-acuatico">Animales Acuáticos</span>
+                    </div>
+                    <div class="animal-content">
+                        <h3 class="animal-name"><i class="fa-solid fa-water"></i> Delfín Mular</h3>
+                        <p class="animal-desc">Mamífero marino de increíble inteligencia, alta sociabilidad y capacidad de ecolocalización para comunicarse.</p>
+                        <ul class="animal-details">
+                            <li><strong><i class="fa-solid fa-mountain-sun"></i> Hábitat:</strong> Océanos templados, caletas marinas y costas.</li>
+                            <li><strong><i class="fa-solid fa-star"></i> Características:</strong> Respiración por espiráculo, piel hidrodinámica suave.</li>
+                            <li><strong><i class="fa-solid fa-fish"></i> Alimentación:</strong> Piscívoro (calamares, peces y crustáceos).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tortuga -->
+                <div class="animal-card" data-category="reptiles">
+                    <div class="animal-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=600&q=80" alt="Tortuga Gigante">
+                        <span class="animal-tag tag-reptil">Reptiles</span>
+                    </div>
+                    <div class="animal-content">
+                        <h3 class="animal-name"><i class="fa-solid fa-shield"></i> Tortuga Gigante</h3>
+                        <p class="animal-desc">Reptil milenario conocido por su longevidad (pueden superar los 150 años) y su caparazón protector óseo.</p>
+                        <ul class="animal-details">
+                            <li><strong><i class="fa-solid fa-mountain-sun"></i> Hábitat:</strong> Islas oceánicas y zonas matorralosas tropicales.</li>
+                            <li><strong><i class="fa-solid fa-star"></i> Características:</strong> Metabolismo lento, gran resistencia a la falta de agua.</li>
+                            <li><strong><i class="fa-solid fa-leaf"></i> Alimentación:</strong> Herbívoro (cactus, pasto, frutas, vegetación nativa).</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTE 1: Sección de Servicios -->
+    <section id="servicios" class="section section-services bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle"><i class="fa-solid fa-concierge-bell"></i> Comodidad & Experiencias</span>
+                <h2 class="section-title">Servicios para Visitantes</h2>
+                <p class="section-description">Diseñamos cada detalle para garantizar una jornada inolvidable y accesible a toda la familia.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-person-walking-with-cane"></i></div>
+                    <h3>Visitas Guiadas</h3>
+                    <p>Recorridos acompañados por biólogos y zoológicos expertos que relatan las historias y comportamientos de las especies.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Recorridos Educativos</h3>
+                    <p>Programas especiales diseñados para colegios y universidades enfocados en ecología y biología ambiental.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-utensils"></i></div>
+                    <h3>Zona de Alimentación</h3>
+                    <p>Restaurantes y cafeterías eco-amigables con alimentos orgánicos, vegetariano y menús infantiles.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-store"></i></div>
+                    <h3>Tienda de Recuerdos</h3>
+                    <p>Adquiere souvenirs, peluches ecológicos y artesanías locales. Las ventas apoyan la conservación.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+                    <h3>Eventos Especiales</h3>
+                    <p>Celebraciones corporativas, cumpleaños temáticos y noches de avistamiento nocturno de fauna.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-child-reaching"></i></div>
+                    <h3>Actividades para Niños</h3>
+                    <p>Talleres interactivos, áreas de juegos al aire libre y granjitas para contacto seguro con animales domésticos.</p>
+                </div>
+            </div>
+
+            <!-- Horarios y Precios -->
+            <div class="info-boxes-grid mt-5">
+                <div class="info-box schedule-box">
+                    <h3><i class="fa-solid fa-clock"></i> Horarios de Atención</h3>
+                    <ul class="schedule-list">
+                        <li><span>Martes a Viernes:</span> <strong>09:00 AM – 05:00 PM</strong></li>
+                        <li><span>Sábados y Domingos:</span> <strong>08:30 AM – 06:00 PM</strong></li>
+                        <li><span>Días Festivos:</span> <strong>08:30 AM – 06:00 PM</strong></li>
+                        <li class="highlight-row"><span>Lunes:</span> <em>Cerrado por Mantenimiento y Cuidado Animal</em></li>
+                    </ul>
+                </div>
+
+                <div class="info-box pricing-box">
+                    <h3><i class="fa-solid fa-tags"></i> Información de Precios</h3>
+                    <ul class="pricing-list">
+                        <li><span>Adultos (13 a 64 años):</span> <strong>$15.00 USD</strong></li>
+                        <li><span>Niños (3 a 12 años):</span> <strong>$8.00 USD</strong></li>
+                        <li><span>Adulto Mayor (+65 años):</span> <strong>$7.00 USD</strong></li>
+                        <li><span>Menores de 3 años:</span> <strong class="badge badge-success">¡ENTRADA GRATIS!</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTE 1: Sección Educativa -->
+    <section id="educacion" class="section section-education">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle"><i class="fa-solid fa-earth-americas"></i> Compromiso Ecológico</span>
+                <h2 class="section-title">Sección Educativa y Conservación</h2>
+                <p class="section-description">Aprende sobre nuestras iniciativas para preservar la vida silvestre y proteger nuestro planeta.</p>
+            </div>
+
+            <div class="education-grid">
+                <div class="edu-card">
+                    <div class="edu-badge"><i class="fa-solid fa-shield-cat"></i> Protección</div>
+                    <h3>Protección de Especies</h3>
+                    <p>Participamos en más de 12 proyectos internacionales de reproducción asistida y salvaguarda de fauna amenazada de extinción.</p>
+                </div>
+
+                <div class="edu-card">
+                    <div class="edu-badge"><i class="fa-solid fa-seedling"></i> Medio Ambiente</div>
+                    <h3>Cuidado del Medio Ambiente</h3>
+                    <p>Operamos con energía solar, sistemas de reciclaje de agua pluvial y vertido cero de plásticos en todo el parque.</p>
+                </div>
+
+                <div class="edu-card">
+                    <div class="edu-badge"><i class="fa-solid fa-book-bookmark"></i> Programas</div>
+                    <h3>Programas Educativos</h3>
+                    <p>Talleres interactivos escolares, seminarios para investigadores y voluntariados ambientales juveniles.</p>
+                </div>
+            </div>
+
+            <!-- Accordion de Datos y Consejos -->
+            <div class="edu-extra-container mt-5">
+                <div class="accordion-wrapper">
+                    <h3><i class="fa-solid fa-lightbulb"></i> Datos Interesantes sobre Animales</h3>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span>¿Sabías que las jirafas duermen menos de 2 horas al día?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-body">
+                            Así es, lo hacen en pequeños intervalos de 5 a 10 minutos para mantenerse alerta ante posibles depredadores en la sabana africana.
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <span>¿Cómo se comunican los delfines en la oscuridad marina?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <div class="accordion-body">
+                            Emite clics ultrasónicos y silbidos característicos que rebotan en objetos cercanos, creando un mapa acústico 3D preciso de su entorno.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tips-wrapper">
+                    <h3><i class="fa-solid fa-hand-holding-leaf"></i> Consejos para Proteger la Naturaleza</h3>
+                    <ul class="tips-list">
+                        <li><i class="fa-solid fa-check-circle text-success"></i> <strong>Reduce el uso de plásticos de un solo uso:</strong> Reemplaza botellas desechables por recipientes reutilizables.</li>
+                        <li><i class="fa-solid fa-check-circle text-success"></i> <strong>Apoya la compra sustentable:</strong> Prefiere productos con certificaciones de impacto ambiental positivo.</li>
+                        <li><i class="fa-solid fa-check-circle text-success"></i> <strong>Respeta la fauna nativa:</strong> No alimentes animales silvestres en parques o áreas naturales protegidas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTE 1: Sección de Contacto -->
+    <section id="contacto" class="section section-contact bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle"><i class="fa-solid fa-paper-plane"></i> Escríbenos</span>
+                <h2 class="section-title">Contáctanos y Planifica tu Visita</h2>
+                <p class="section-description">¿Tienes preguntas o deseas realizar una reserva grupal? Ponte en contacto con nuestro equipo.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Formulario de Contacto -->
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form" onsubmit="event.preventDefault(); alert('¡Gracias por tu mensaje! Te contactaremos muy pronto.');">
+                        <h3><i class="fa-solid fa-envelope-open-text"></i> Formulario de Contacto</h3>
+                        
+                        <div class="form-group">
+                            <label for="nombre"><i class="fa-solid fa-user"></i> Nombre Completo:</label>
+                            <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Ej. Juan Pérez" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email"><i class="fa-solid fa-at"></i> Correo Electrónico:</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="ejemplo@correo.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono"><i class="fa-solid fa-phone"></i> Teléfono:</label>
+                            <input type="tel" id="telefono" name="telefono" class="form-control" placeholder="+57 300 123 4567" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje"><i class="fa-solid fa-comment-dots"></i> Mensaje:</label>
+                            <textarea id="mensaje" name="mensaje" class="form-control" rows="4" placeholder="Escribe tu inquietud o solicitud de reserva aquí..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block"><i class="fa-solid fa-paper-plane"></i> Enviar Mensaje</button>
+                    </form>
+                </div>
+
+                <!-- Detalles de Ubicación y Redes -->
+                <div class="contact-info-wrapper">
+                    <div class="info-card">
+                        <h3><i class="fa-solid fa-location-dot"></i> Información de Contacto</h3>
+                        
+                        <ul class="contact-details-list">
+                            <li>
+                                <i class="fa-solid fa-map-pin"></i>
+                                <div>
+                                    <strong>Dirección:</strong>
+                                    <p>Av. Ambiental Km 4, Reserva Natural EcoSantuario</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-clock"></i>
+                                <div>
+                                    <strong>Horarios:</strong>
+                                    <p>Mar a Dom: 8:30 AM – 6:00 PM (Lunes Cerrado)</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-phone-volume"></i>
+                                <div>
+                                    <strong>Teléfono Directo:</strong>
+                                    <p>+1 (800) 555-ZOOLOGICO / (01) 8000-112233</p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="social-links-container">
+                            <h4>Nuestras Redes Sociales</h4>
+                            <div class="social-icons">
+                                <a href="#" class="social-btn facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#" class="social-btn instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="social-btn twitter" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#" class="social-btn youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- Ubicación simulada mapa -->
+                        <div class="map-placeholder">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>Ubicación GPS: 4.60971° N, 74.08175° W</span>
+                            <small>Zoológico EcoReserva BioSantuario Principal</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="logo logo-footer">
+                    <i class="fa-solid fa-leaf"></i>
+                    <span>EcoReserva BioSantuario</span>
+                </div>
+                <p>Comprometidos con la conservación, la educación ambiental y el bienestar animal desde hace más de 20 años.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navegación Rápida</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#animales">Animales</a></li>
+                    <li><a href="#servicios">Servicios y Tarifas</a></li>
+                    <li><a href="#educacion">Educación Ambiental</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Despliegue CI/CD Info</h4>
+                <div class="cicd-badge">
+                    <i class="fa-brands fa-aws"></i>
+                    <span>AWS CodePipeline + CodeBuild + IIS</span>
+                </div>
+                <p class="small text-muted mt-2">Versión 1.0.0 — Desplegado automáticamente vía GitHub y AWS Systems Manager.</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 EcoReserva BioSantuario Zoológico. Todos los derechos reservados. | Taller Práctico AWS CI/CD.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts JavaScript -->
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 18
+    commands:
+      - echo "==> [AWS CodeBuild] Iniciando fase de instalación..."
+      - node --version
+
+  pre_build:
+    commands:
+      - echo "==> [AWS CodeBuild] Validando integridad de archivos HTML, CSS y JS..."
+      - test -f index.html || (echo "ERROR: index.html no encontrado" && exit 1)
+      - test -d css || (echo "ERROR: directorio css no encontrado" && exit 1)
+      - test -d js || (echo "ERROR: directorio js no encontrado" && exit 1)
+
+  build:
+    commands:
+      - echo "==> [AWS CodeBuild] Empaquetando sitio web estático para zoológico..."
+      - mkdir -p dist
+      - cp -r index.html css js scripts dist/
+      - cd dist && zip -r ../zoologico-app.zip . && cd ..
+      - echo "==> Empaquetado exitoso: zoologico-app.zip creado."
+
+  post_build:
+    commands:
+      - echo "==> [AWS CodeBuild] Fase post-construcción finalizada con éxito."
+      - echo "==> Listo para despliegue automático mediante AWS Systems Manager Run Command en IIS."
+
+artifacts:
+  files:
+    - '**/*'
+  name: ZoologicoWebsiteBuild-$(date +%Y-%m-%d)
